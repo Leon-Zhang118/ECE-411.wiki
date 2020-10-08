@@ -1,7 +1,13 @@
 Welcome to the ECE-411 wiki!
 
-#*****Team members*******
+# Team members 
 
+Zheliang Zhang
+ 
+Jinghan Zhang 
 
-#******Documentations******
+Danny Wu
+  
+Benjamin Vu
 
+# Documents
