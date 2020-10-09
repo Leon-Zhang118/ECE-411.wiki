@@ -12,4 +12,4 @@ Benjamin Vu
 
 # Documents
 
-[[411 project ides]]
+[[411 project ideas]]
