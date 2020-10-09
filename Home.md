@@ -11,4 +11,3 @@ Danny Wu
 Benjamin Vu
 
 # Documents
-[[411 project ideas]]
