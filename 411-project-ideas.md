@@ -1,0 +1,1 @@
+[ideas](https://github.com/Leon-Zhang118/ECE-411/blob/master/411%20project%20ideas.pdf)
