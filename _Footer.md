@@ -9,8 +9,7 @@ Danny Wu
 Benjamin Vu
 
 # Documents
-[[ 411 project ideas]]
-
+[[ Team 4 project ideas]]
 
 [[ ECE 411 PDS]]
 
