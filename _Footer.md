@@ -14,3 +14,5 @@ Benjamin Vu
 [[ ECE 411 PDS]]
 
 [[ Schematic]]
+
+[Fingerprint lock BOM](https://github.com/Leon-Zhang118/ECE-411/blob/master/Fingerprint%20lock%20BOM.txt)
