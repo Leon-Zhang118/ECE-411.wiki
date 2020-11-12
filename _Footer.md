@@ -15,7 +15,7 @@ Benjamin Vu
 
 [Schematic](https://github.com/Leon-Zhang118/ECE-411/blob/master/Fingerprint%20Lock/Fingerprint_lock1_1.sch)
 
-[prototype](https://github.com/Leon-Zhang118/ECE-411/blob/master/Fingerprint%20Lock/prototype.jpg)
+[Prototype](https://github.com/Leon-Zhang118/ECE-411/blob/master/Fingerprint%20Lock/prototype.jpg)
 
 [Fingerprint Lock PCB ](https://github.com/Leon-Zhang118/ECE-411/blob/master/Fingerprint%20Lock/Fingerprint_lock1_1.brd)
 
