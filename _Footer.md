@@ -22,3 +22,5 @@ Benjamin Vu
 [Schematic PNG](https://github.com/Leon-Zhang118/ECE-411/blob/master/Fingerprint%20Lock/Fingerprint%20Lock.PNG)
 
 [Fingerprint lock BOM](https://github.com/Leon-Zhang118/ECE-411/blob/master/Fingerprint%20lock%20BOM.txt)
+
+[Project schedule](https://github.com/Leon-Zhang118/ECE-411/blob/master/411%20Project%20Plan.mpp)
